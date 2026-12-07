@@ -1,43 +1,22 @@
-import './App.css'
+import Header from './Components/Header/Header.jsx';
+import Footer from './Components/Footer/Footer.jsx';
+import Food from './Components/Food/Food.jsx';
+import Card from './Components/Card/Card.jsx'; 
+import AboutMeCard from './Components/Card/AboutMeCard.jsx'; 
+import InterestCard from './Components/Card/InterestCard.jsx'; 
 
 function App() {
-
-  const yourName = "Kazuya Renslo";
-
-  const currentYear = 2026;
-
-  const favcolor = "blue";
-
-
   return (
     <div>
-
-      <h1>Hello, React!</h1>
-
-      <h2>My name is {yourName}</h2>
-
-      <p>I’m learning React in {currentYear}.</p>
-
-      <p>This is my first React component!</p>
-
-      <ul>
-        <li style={{ color: favcolor }}>Webpages</li>
-
-        <li style={{ color: favcolor }}>Applications</li>
-
-        <li style={{ color: favcolor }}>Informational websites</li>
-
-      </ul>
-
-      <img src="./src/assets/images (14).jpg" alt="Code" />
-
+      <Header />
+      <main>
+        <h2>Welcome to my website!</h2>
+        <Food />
+        <AboutMeCard />
+        <InterestCard />
+      </main>
+      <Footer />
     </div>
-
-
-
-  )
-
+  );
 }
-
-
 export default App;
