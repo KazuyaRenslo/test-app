@@ -1,9 +1,9 @@
-import Header from './Components/Header/Header.jsx';
-import Footer from './Components/Footer/Footer.jsx';
-import Food from './Components/Food/Food.jsx';
-import Card from './Components/Card/Card.jsx'; 
-import AboutMeCard from './Components/Card/AboutMeCard.jsx'; 
-import InterestCard from './Components/Card/InterestCard.jsx'; 
+import Header from './Components/Header.jsx';
+import Footer from './Components/Footer.jsx';
+import Food from './Components/Food.jsx';
+import Card from './Components/Card.jsx'; 
+import AboutMeCard from './Components/AboutMeCard.jsx'; 
+import InterestCard from './Components/InterestCard.jsx'; 
 
 function App() {
   return (
