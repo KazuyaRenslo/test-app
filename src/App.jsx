@@ -4,7 +4,7 @@ import Food from './Components/Food.jsx';
 import Card from './Components/Card.jsx'; 
 import AboutMeCard from './Components/AboutMeCard.jsx'; 
 import InterestCard from './Components/InterestCard.jsx'; 
-
+import Blurb from './Components/blurb.jsx';
 function App() {
   return (
     <div>
@@ -14,6 +14,7 @@ function App() {
         <Food />
         <AboutMeCard />
         <InterestCard />
+        <Blurb />
       </main>
       <Footer />
     </div>
